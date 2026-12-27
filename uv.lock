@@ -294,7 +294,7 @@ wheels = [
 ]
 
 [[package]]
-name = "website"
+name = "website-backend"
 source = { virtual = "." }
 dependencies = [
     { name = "cachetools" },
