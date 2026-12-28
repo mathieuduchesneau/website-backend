@@ -1,4 +1,4 @@
-# website
+# website-backend
 
 FastAPI backend of [mathieuduchesneau.ca](https://mathieuduchesneau.ca).
 
